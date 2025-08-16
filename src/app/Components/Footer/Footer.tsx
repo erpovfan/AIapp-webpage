@@ -14,12 +14,12 @@ function Footer() {
           <div className="flex flex-row gap-x-1 pr-2 justify-center items-center text-gray-700">
             <Copyright className="w-4 h-4 text-gray-500" />
             <span className="text-sm md:text-base font-medium">
-              2025 Home AI
+              2025 Fashion AI
             </span>
           </div>
 
           {/* Social media section */}
-          <div className="flex flex-row pl-1  justify-center items-center">
+          <div className="flex flex-row pl-1 lg:gap-x-1  justify-center items-center">
             <span className="text-sm md:text-base text-gray-600 font-medium">
               Follow us on
             </span>

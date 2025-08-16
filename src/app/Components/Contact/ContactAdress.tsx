@@ -136,13 +136,13 @@ function ContactAdress() {
               Get in Touch
             </h3>
             <p className="text-gray-600 text-sm md:text-base">
-              Prefer to call? We&apos;re here to help
+              Prefer to email? We&apos;re here to help
             </p>
             <a
-              href="tel:+44123456789"
+              href="mailto:fashionai@gmail.com"
               className="text-purple-600 hover:text-purple-800 text-xs md:text-sm font-medium inline-flex items-center mt-2 transition-colors duration-200"
             >
-              +44 (0) 123 456 789
+              fashionai@gamil.com
             </a>
           </div>
         </div>

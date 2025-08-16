@@ -11,21 +11,37 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 function MainHeader() {
   gsap.registerPlugin(SplitText, ScrollTrigger);
-  useGSAP(() => {
-    gsap.timeline({ repeat: -1, yoyo: true }).fromTo(
-      "#f1",
-      {
-        width: "10%",
-      },
-      {
-        width: "90%",
-        duration: 3,
-        ease: "power1.inOut",
-      },
-      0
-    );
-  }, []);
+  // useGSAP(() => {
+  //   gsap.timeline({ repeat: -1, yoyo: true }).fromTo(
+  //     "#f1",
+  //     {
+  //       width: "10%",
+  //     },
+  //     {
+  //       width: "90%",
+  //       duration: 3,
+  //       ease: "power1.inOut",
+  //     },
+  //     0
+  //   );
+  // }, []);
 
+  useGSAP(() => {
+    gsap
+      .timeline({ repeat: -1, yoyo: true })
+      .fromTo(
+        "#f1",
+        {
+          width: "10%",
+        },
+        {
+          width: "90%",
+          duration: 2.5,
+          ease: "power1.inOut",
+        }
+      )
+      .to({}, { duration: 1 });
+  }, []);
   useGSAP(() => {
     const Scrollt = gsap.timeline({
       scrollTrigger: {
@@ -163,11 +179,8 @@ function MainHeader() {
                   id="HeroHeading"
                   className="text-4xl opacity-0 md:text-5xl lg:text-6xl xl:text-7xl font-bold text-gray-900 leading-tight "
                 >
-                  Redesign your{" "}
-                  <span id="HeroHeadingSpan" className="text-[#0a19e7] ">
-                    interior
-                  </span>{" "}
-                  using AI
+                  <span>See your Clothes on </span>
+                  <span className="block">Elegant Styles </span>
                 </h1>
 
                 {/* Subheading */}
@@ -175,8 +188,8 @@ function MainHeader() {
                   id="HeroDesciption"
                   className="text-lg md:text-xl lg:text-2xl font-normal leading-relaxed text-gray-600 max-w-lg opacity-0"
                 >
-                  Unleash Creativity in Every Corner: Let Home AI Redesign Your
-                  Room with cutting-edge artificial intelligence.
+                  Reimagine Your Wardrobe: Let AI Creatively Showcase Your
+                  Clothes in Stunning, Realistic Styles.
                 </h2>
               </div>
 
@@ -204,21 +217,24 @@ function MainHeader() {
           <div className="col-span-1 order-1 lg:order-2 flex items-center justify-center">
             <div className="relative w-full max-w-lg lg:max-w-none flex overflow-hidden rounded-3xl">
               <Image
-                id="f1"
-                src="/BA/f2.jpg"
-                alt="AI Interior Design Preview"
-                width={2000}
-                height={2000}
-                className=" w-[10%]  h-[239px] md:h-[300px] rounded-l-3xl lg:h-[550px] object-cover  shadow-2xl hover:shadow-3xl  hover:scale-105"
-              />
-              <Image
                 id="f2"
                 src="/BA/f1.jpg"
                 alt="AI Interior Design Preview"
                 width={2000}
                 height={2000}
-                className=" w-[90%]   h-[239px] rounded-r-3xl md:h-[300px] lg:h-[550px] object-cover  shadow-2xl hover:shadow-3xl  hover:scale-105"
+                className="w-[90%] h-[239px] rounded-l-3xl md:h-[300px] lg:h-[550px] object-cover shadow-2xl"
               />
+
+              <Image
+                id="f1"
+                src="/BA/f2.jpg"
+                alt="AI Interior Design Preview"
+                width={2000}
+                height={2000}
+                className="absolute top-0 right-0 h-[239px] md:h-[300px] lg:h-[550px] object-cover rounded-r-3xl shadow-2xl"
+                style={{ width: "10%" }}
+              />
+
               {/* Decorative Elements */}
               <div className="absolute -top-6 -right-4 w-8 h-8 bg-blue-500 rounded-full opacity-20 animate-pulse"></div>
               <div className="absolute -bottom-4 -left-4 w-6 h-6 bg-purple-500 rounded-full opacity-20 animate-pulse delay-1000"></div>

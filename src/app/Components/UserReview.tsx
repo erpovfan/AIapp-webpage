@@ -5,19 +5,19 @@ function UserReview() {
   const ReviewData = [
     {
       review:
-        "“This app effortlessly transformed my room with stunning ideas I hadn’t considered. It’s a total game-changer!”",
+        "“This app effortlessly showed my outfits in ways I hadn’t imagined before, absolutely stunning results. Truly amazing!”",
       author: "Andrea S.",
       rating: 5,
     },
     {
       review:
-        "“With limited design skills, this app was a lifesaver! The AI offered countless beautiful options, and I found the perfect design. Truly impressed!”",
+        "“FashionAI gave me endless creative outfit ideas. I finally see my wardrobe in a whole new light!”",
       author: "Michael T.",
       rating: 5,
     },
     {
       review:
-        "“This app is like having a personal interior designer in my pocket! The AI’s suggestions were both visually appealing and practical. My room looks magazine-worthy now. Thank you!”",
+        "“This app is pure magic! My outfits have never looked this professional and stylish!”",
       author: "Ryan G.",
       rating: 5,
     },
@@ -32,8 +32,8 @@ function UserReview() {
             What our users are saying <span className="text-blue-600">👋</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
-            Join thousands of satisfied customers who have transformed their
-            spaces with Home AI
+            See why thousands of fashion lovers trust AI to transform their
+            wardrobe with FashionAI
           </p>
         </div>
 
@@ -44,7 +44,6 @@ function UserReview() {
               key={index}
               review={item.review}
               author={item.author}
-              rating={item.rating}
             />
           ))}
         </div>
@@ -52,7 +51,7 @@ function UserReview() {
         {/* Call to Action */}
         <div className="text-center mt-12 md:mt-16">
           <p className="text-gray-600 text-lg mb-4">
-            Ready to transform your space?
+            Ready to transform your style?
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <div className="text-sm text-gray-500 bg-white px-4 py-2 rounded-full border border-gray-200">
